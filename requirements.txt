@@ -1,0 +1,5 @@
+Flask>=2.0
+python-dotenv>=0.19
+werkzeug>=2.0
+PyPDF2>=1.26
+python-docx>=0.8.11
